@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Board from "./Board.jsx";
 import "./App.css";
 
-const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:5000";
+const API_BASE = import.meta.env.VITE_API_BASE || "https://knights-tour-backend.onrender.com";
 
 export default function App() {
   const [boardSize, setBoardSize] = useState(8);
